@@ -38,6 +38,13 @@ git push -u origin main
 
 Abra o endereço do projeto, entre com usuário e senha e use a aba Relatório para baixar o CSV do mês.
 
+## Como usar PG, PEND e cartões
+
+- **PG (verde)** é pago ou recebido. **PEND (amarelo)** é o que ainda falta. Clique no botão ao lado do valor para alternar, ou use "Marcar todos PG" em cada lista. Os totais PG e PEND aparecem em cada quinzena e no resumo do mês.
+- **+ Saída** pergunta a forma de pagamento: Pix, Dinheiro ou Cartão de crédito. No cartão você escolhe Hipercard, Inter ou Luiza e o dia da compra.
+- Compra no cartão não sai do caixa na hora: ela entra na fatura do cartão e sai quando a fatura é paga. Fechamento: Inter dia 14, Hipercard dia 01, Luiza dia 13 (a compra feita no dia do fechamento já vai para a fatura seguinte). Os dias de fechamento e vencimento podem ser mudados na aba Cartões.
+- O vencimento da Luiza (dia 20) é uma estimativa: troque pelo real na aba Cartões.
+
 ## Segurança
 
 - A senha fica só nas variáveis do Vercel (visíveis apenas para quem tem acesso ao seu projeto), nunca no código nem no GitHub.
